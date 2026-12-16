@@ -1,0 +1,10 @@
+outputs/
+data/
+*.csv
+*.parquet
+*.tsv
+*.jsonl
+.ipynb_checkpoints/
+__pycache__/
+.cache/
+agent-tools/
